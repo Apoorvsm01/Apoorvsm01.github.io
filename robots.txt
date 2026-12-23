@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://apoorvsm01.github.io/portfolio/sitemap.xml
+Sitemap: https://apoorved.com/portfolio/sitemap.xml
